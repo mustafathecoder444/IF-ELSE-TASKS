@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <script>
+        // 1. Number Check
+          var number = prompt("Enter Number");
+          if(number > 0){
+            console.log("Positive Number");
+          } else if(number < 0){
+            console.log("Negative Number");
+          } else {
+            console.log("Zero");
+          }
+        //   2. Age Category
+        var Age = prompt("Enter Your Age");
+        if(Age >= 0 && Age <= 12){
+            console.log("Child");
+        } else if(Age >= 13 && Age <= 19){
+            console.log("Teenager");
+        } else if(Age >= 20 && Age <= 59){
+            console.log("Adult");
+        } else if(Age >= 60){
+            console.log("Senior Citizen");
+        }
+        // 3. Temperature Message
+           var Temperature = prompt("Enter Temperature");
+            if(Temperature < 0){
+                console.log("Freezing Cold");
+            } else if(Temperature >=0 && Temperature <=15){
+                  console.log("Cold Weather");
+            } else if(Temperature >=16 && Temperature <=30){
+              console.log("Pleasant day");
+            } else if(Temperature > 30){
+              console.log("Hot day");
+            }
+            // 4. Marks Grade System 
+               var Marks = prompt("Enter Your Marks");
+               if(Marks >= 90 && Marks <=100){
+                console.log("A");
+               } else if(Marks >=80 && Marks <=89){
+                console.log("B");
+               } else if(Marks >=70 && Marks <=79){
+                console.log("C");
+               } else if(Marks >=60 && Marks <=69){
+                console.log("D");
+               } else if(Marks < 60){
+                console.log("Fail");
+               }
+              //  5. Traffic Light System
+                  var Light = prompt("Red, Yellow and Green");
+                  if(Light.toLowerCase() === "red"){
+                    console.log("Stop");
+                  } else if(Light.toLowerCase() === "yellow"){
+                    console.log("Get Ready");
+                  } else if(Light.toLowerCase() === "green"){
+                    console.log("Go");
+                  } else{
+                    console.log("Invalid Signal");
+                  }
+                  // 6. Day Of Week
+                     var DayOfWeek = prompt("Enter Day Of Week");
+                     if(DayOfWeek.toLowerCase() === "1"){
+                      console.log("Monday");
+                     } else if(DayOfWeek.toLowerCase() === "2"){
+                      console.log("Tuesday");
+                     } else if(DayOfWeek.toLowerCase() === "3"){
+                      console.log("Wednesday");
+                     } else if(DayOfWeek.toLowerCase() === "4"){
+                      console.log("Thursday");
+                     } else if(DayOfWeek.toLowerCase() === "5"){
+                      console.log("Friday");
+                     } else if(DayOfWeek.toLowerCase() === "6"){
+                      console.log("Saturday");
+                     } else if(DayOfWeek.toLowerCase() === "7"){
+                      console.log("Sunday");
+                     } else{
+                      console.log("Invalid Day");
+                     }
+                    //  7. Password Strength Check
+                        var PasswordLength = prompt("Enter Your Password");
+                        if(PasswordLength < 6){
+                          console.log("Weak Password");
+                        } else if(PasswordLength >= 6 && PasswordLength <=10){
+                          console.log("Moderate Password");
+                        } else if(PasswordLength > 10){
+                          console.log("Strong Password");
+                        }
+                        // 8. Electricity Bill
+                           var Units = prompt("Enter Your Units");
+                           if(Units >=0 && Units <=100){
+                            console.log("Rupees 5 Per Unit");
+                           } else if(Units >=101 && Units <=200){
+                            console.log("Rupees 7 Per Unit");
+                           } else if(Units >=201 && Units <=500){
+                             console.log("Rupees 10 Per Unit");
+                           } else if(Units > 500){
+                            console.log("Rupees 12 Per Unit");
+                           }
+     </script>          
+</body>
+</html>

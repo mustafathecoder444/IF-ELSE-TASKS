@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+       <!-- 3. Login Authentication  -->
+         <script>
+             var userName = prompt("Enter Your UserName");
+             var password = prompt("Enter Your Password");
+             if(!userName || !password){
+                console.log("Please Enter UserName and Password");
+             } else if(userName === "admin" && password === "1234"){
+                console.log("Login Successful");
+             } else{
+                console.log("Invalid Credentials");
+             }
+         </script>
+</body>
+</html>
